@@ -1,0 +1,99 @@
+@font-face {
+    font-family: hey;
+    src: url(./HelveticaNowDisplay-Hairline.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color:whitesmoke;
+}
+#navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px;
+    
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+#first{
+    display: flex;
+    gap: 53px;
+    
+    
+    
+}
+#second{
+    text-transform: uppercase;
+    font-weight: 900;
+
+}
+#third{
+    display: flex;
+    gap: 53px;
+   
+}
+#main>h1{
+    font-size: 220px;
+    padding: 40px;
+    font-weight: 400;
+}
+#leftdets{
+    margin-top: 95px;
+    padding-left: 35px;
+    width: 389px;
+    line-height: 20px;
+}
+#leftdets #lsecond{
+    margin-top: 30px;
+}
+#leftdets p{
+    margin-top: 5px;
+}
+#footer{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    padding: 15px 35px;
+
+}
+#footer h4{
+    text-transform: capitalize;
+    font-style: italic;
+    font-weight: 200;
+}
+#main>img{
+    position: absolute;
+    
+}
+#main #one{
+    top: 36%;
+    left: 629px;
+    height: 150px;
+}
+#main #two{
+    top: 40%;
+    left: 819px;
+    height: 220px;
+}
+#main #three{
+    top: 50%;
+    left: 739px;
+    height: 189px;
+}
+
